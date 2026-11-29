@@ -1,4 +1,22 @@
 [[tracks]]
+name = 'Janie'
+artist = 'Ethel Cain'
+album = '''Willoughby Tucker, I'll Always Love You'''
+listened_at = '2026-11-29T18:04:06Z'
+
+[[tracks]]
+name = 'Waco, Texas'
+artist = 'Ethel Cain'
+album = '''Willoughby Tucker, I'll Always Love You'''
+listened_at = '2026-11-29T17:48:50Z'
+
+[[tracks]]
+name = 'Tempest'
+artist = 'Ethel Cain'
+album = '''Willoughby Tucker, I'll Always Love You'''
+listened_at = '2026-11-29T17:38:49Z'
+
+[[tracks]]
 name = 'While The Cold Winter Waiting'
 artist = 'Trentemøller'
 album = 'The Last Resort'
