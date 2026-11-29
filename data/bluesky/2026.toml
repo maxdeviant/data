@@ -1,4 +1,29 @@
 [[posts]]
+uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n3gjtifzy22o'
+created_at = '2026-11-29T05:56:05.076Z'
+text = 'Best I can do is a cryptic moderation list.'
+
+[posts.in_reply_to]
+uri = 'at://did:plc:gq4fo3u6tqzzdkjlwzpb23tj/app.bsky.feed.post/3n3gexqzevs2w'
+author_did = 'did:plc:gq4fo3u6tqzzdkjlwzpb23tj'
+author_handle = 'dame.is'
+
+[[posts]]
+uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n3gcyyxvnk2i'
+created_at = '2026-11-29T03:53:54.019Z'
+text = '“Block until $condition”'
+
+[posts.in_reply_to]
+uri = 'at://did:plc:dqrcz4py2hrv4lzcs6ygoagj/app.bsky.feed.post/3n3gcsryqms2e'
+author_did = 'did:plc:dqrcz4py2hrv4lzcs6ygoagj'
+author_handle = 'fasterthanli.me'
+
+[[posts]]
+uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n3gctzuxik2n'
+created_at = '2026-11-29T03:51:07.199Z'
+text = 'Thalassophobia.'
+
+[[posts]]
 uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n3ftxodhvc2a'
 created_at = '2026-11-28T23:24:43.173Z'
 text = 'Sunset in the Hinterlands.'
