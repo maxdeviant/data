@@ -1,4 +1,22 @@
 [[posts]]
+uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n3hfwnwkzs2o'
+created_at = '2026-11-29T14:18:56.299Z'
+text = '''
+Sounds like it’s time to create a blocklist for people arguing about blocklists.
+
+Then they can instead argue about being put on the blocklist blocklist when they get a Listifications notification.'''
+
+[posts.in_reply_to]
+uri = 'at://did:plc:izc4epknbvpf2hk3gq7evk4k/app.bsky.feed.post/3n3gx2y3m222i'
+author_did = 'did:plc:izc4epknbvpf2hk3gq7evk4k'
+author_handle = 'demigirlboss.win'
+
+[[posts]]
+uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n3hfciktks2o'
+created_at = '2026-11-29T14:07:39.584Z'
+text = 'Ah, so it isn’t just the Listifications *users* who have brain damage.'
+
+[[posts]]
 uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n3gjtifzy22o'
 created_at = '2026-11-29T05:56:05.076Z'
 text = 'Best I can do is a cryptic moderation list.'
