@@ -1,4 +1,14 @@
 [[posts]]
+uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n3jwbdvspc2d'
+created_at = '2026-11-30T14:16:34.229Z'
+text = 'So what you’re saying is we need to toss a few hundred million dollars Freehold Games’ way?'
+
+[posts.in_reply_to]
+uri = 'at://did:plc:n4765ftlk5sxhgd5low6rqbd/app.bsky.feed.post/3n3j3rfvrvs23'
+author_did = 'did:plc:n4765ftlk5sxhgd5low6rqbd'
+author_handle = 'unormal.bsky.social'
+
+[[posts]]
 uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n3i76spz522o'
 created_at = '2026-11-29T21:50:53.308Z'
 text = '💅🏻 🔪 🥺'
