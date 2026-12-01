@@ -1,4 +1,34 @@
 [[tracks]]
+name = 'Chokehold'
+artist = 'Sleep Token'
+album = 'Take Me Back to Eden'
+listened_at = '2026-12-01T03:21:14Z'
+
+[[tracks]]
+name = 'Euclid'
+artist = 'Sleep Token'
+album = 'Take Me Back to Eden'
+listened_at = '2026-12-01T03:15:54Z'
+
+[[tracks]]
+name = 'God Botherer'
+artist = 'HEALTH'
+album = 'VOL. 4 :: SLAVES OF FEAR'
+listened_at = '2026-12-01T03:07:20Z'
+
+[[tracks]]
+name = 'Take Me Back to Eden'
+artist = 'Sleep Token'
+album = 'Take Me Back to Eden'
+listened_at = '2026-12-01T03:07:19Z'
+
+[[tracks]]
+name = 'SLAVES OF FEAR'
+artist = 'HEALTH'
+album = 'VOL. 4 :: SLAVES OF FEAR'
+listened_at = '2026-11-30T22:52:10Z'
+
+[[tracks]]
 name = 'Feel Nothing'
 artist = 'HEALTH'
 album = 'VOL. 4 :: SLAVES OF FEAR'

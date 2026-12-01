@@ -1,4 +1,19 @@
 [[posts]]
+uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n3meuoxbr22a'
+created_at = '2026-12-01T13:43:15.213Z'
+text = 'Lean'
+
+[posts.in_reply_to]
+uri = 'at://did:plc:vt464ohreg6sglmnb4cuctmr/app.bsky.feed.post/3n3lvxiy7ks24'
+author_did = 'did:plc:vt464ohreg6sglmnb4cuctmr'
+author_handle = 'eikopf.com'
+
+[[posts]]
+uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n3mergglic2a'
+created_at = '2026-12-01T13:41:25.605Z'
+text = 'Where does this guy get off?'
+
+[[posts]]
 uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n3jwbdvspc2d'
 created_at = '2026-11-30T14:16:34.229Z'
 text = 'So what you’re saying is we need to toss a few hundred million dollars Freehold Games’ way?'
