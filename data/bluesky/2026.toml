@@ -1,4 +1,88 @@
 [[posts]]
+uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n3nu6q3tn226'
+created_at = '2026-12-02T03:49:57.821Z'
+text = '''
+I've always thought that Laravel looked like a nice framework, but I wasn't about to use PHP.
+
+But I think I may have to take this for a test drive.'''
+
+[[posts]]
+uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n3noyo6y3k26'
+created_at = '2026-12-02T02:17:05.790Z'
+text = 'Congrats!'
+
+[posts.in_reply_to]
+uri = 'at://did:plc:4w3lx5jmokfvihilz2q562ev/app.bsky.feed.post/3n3nouqlnvm2r'
+author_did = 'did:plc:4w3lx5jmokfvihilz2q562ev'
+author_handle = 'seldo.com'
+
+[[posts]]
+uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n3noszaj622p'
+created_at = '2026-12-02T02:13:56.048Z'
+text = '''
+> Rust is not inherently better than C
+
+*error buzzer sound*
+
+Safe Rust protects you categorically from the sorts of security issues that are plaguing us right now thanks to C’s lack of memory safety.
+
+It’s unconscionable to write new code in C if you have the option not to.'''
+
+[posts.in_reply_to]
+uri = 'at://did:plc:f3eza2bwrdyrpllqaagktcmw/app.bsky.feed.post/3n3nnjolmok2u'
+author_did = 'did:plc:f3eza2bwrdyrpllqaagktcmw'
+author_handle = 'mamday.bsky.social'
+
+[[posts]]
+uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n3n4wym5vk2c'
+created_at = '2026-12-01T20:54:02.246Z'
+text = '''
+A new language each day is wild work!
+
+I was thinking that a language per year could be interesting. Especially when some years have stuff like the Intcode computer that is a recurring theme, and you could build that in as a language feature.'''
+
+[posts.in_reply_to]
+uri = 'at://did:plc:2rlnwodv5q2mrufptto7n3x5/app.bsky.feed.post/3n3n4tnmo5c2a'
+author_did = 'did:plc:2rlnwodv5q2mrufptto7n3x5'
+author_handle = 'nlopes.dev'
+
+[[posts]]
+uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n3n3htxjec2p'
+created_at = '2026-12-01T20:27:40.313Z'
+text = 'Advent of Code, except you use an LLM to create a new programming language to solve the puzzles in.'
+
+[[posts]]
+uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n3msbifdo22p'
+created_at = '2026-12-01T17:43:03.184Z'
+text = '''I'm a sucker for a good heist film.'''
+
+[posts.in_reply_to]
+uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n3msapmar22p'
+author_did = 'did:plc:i4mpbrvmprmuyqwum2odtfhz'
+author_handle = 'maxdeviant.com'
+
+[[posts]]
+uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n3msapmar22p'
+created_at = '2026-12-01T17:42:37.196Z'
+text = '''
+Just had this pop up in my YouTube feed, and I am pumped.
+
+Robert Pattinson and Denzel Washington? Sign me up!'''
+
+[posts.in_reply_to]
+uri = 'at://did:plc:gq4fo3u6tqzzdkjlwzpb23tj/app.bsky.feed.post/3n3mryegvns22'
+author_did = 'did:plc:gq4fo3u6tqzzdkjlwzpb23tj'
+author_handle = 'dame.is'
+
+[[posts]]
+uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n3ms24u76s2p'
+created_at = '2026-12-01T17:38:56.207Z'
+text = '''
+My wife and I watch The Muppet Christmas Carol on Christmas Eve every year, and this year it's going to hit different.
+
+RIP Michael Caine.'''
+
+[[posts]]
 uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n3meuoxbr22a'
 created_at = '2026-12-01T13:43:15.213Z'
 text = 'Lean'
