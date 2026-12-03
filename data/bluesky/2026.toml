@@ -1,4 +1,109 @@
 [[posts]]
+uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n3rqxcaj522p'
+created_at = '2026-12-03T17:02:46.139Z'
+text = 'Love Phoebe 🖤'
+
+[posts.in_reply_to]
+uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n3rqufrsgc2p'
+author_did = 'did:plc:i4mpbrvmprmuyqwum2odtfhz'
+author_handle = 'maxdeviant.com'
+
+[[posts]]
+uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n3rqufrsgc2p'
+created_at = '2026-12-03T17:01:09.177Z'
+text = 'I should really generate my own version of this from my own Last.fm data, but here we go:'
+
+[[posts]]
+uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n3rq6h6brc2c'
+created_at = '2026-12-03T16:48:52.449Z'
+text = 'Hi Leo!'
+
+[posts.in_reply_to]
+uri = 'at://did:plc:3ohd5nodgvayjdegkhzayr6q/app.bsky.feed.post/3n3rpvufass2z'
+author_did = 'did:plc:3ohd5nodgvayjdegkhzayr6q'
+author_handle = 'adamchalmers.com'
+
+[[posts]]
+uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n3qk2evln226'
+created_at = '2026-12-03T05:26:33.657Z'
+text = '''
+Alright, I’m going to bed.
+
+I hope the internet is still here in the morning.'''
+
+[[posts]]
+uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n3qhs7eqkk2b'
+created_at = '2026-12-03T04:46:11.947Z'
+text = 'I’m trying to gauge how much I should or should not be freaking the fuck out, and there’s just no way of knowing thanks to the vagueposting.'
+
+[posts.in_reply_to]
+uri = 'at://did:plc:sl3g3nhnad34sfhjnqdivbzd/app.bsky.feed.post/3n3poudrqyk26'
+author_did = 'did:plc:sl3g3nhnad34sfhjnqdivbzd'
+author_handle = 'sunshowers.io'
+
+[[posts]]
+uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n3qfpggdas2b'
+created_at = '2026-12-03T04:08:51.189Z'
+text = 'My feelings, exactly.'
+
+[posts.in_reply_to]
+uri = 'at://did:plc:ctphcgyhnllfluywokibtrgb/app.bsky.feed.post/3n3p7xkeafs2u'
+author_did = 'did:plc:ctphcgyhnllfluywokibtrgb'
+author_handle = 'davidcrespo.bsky.social'
+
+[[posts]]
+uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n3q2qdimts2z'
+created_at = '2026-12-03T00:52:30.511Z'
+text = 'I hope you took an armored car back home!'
+
+[posts.in_reply_to]
+uri = 'at://did:plc:un23dtmo4c2fqjmhcwhdk74k/app.bsky.feed.post/3n3pzyw2yqc2t'
+author_did = 'did:plc:un23dtmo4c2fqjmhcwhdk74k'
+author_handle = 'stdlib.bsky.social'
+
+[[posts]]
+uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n3paiunj6k27'
+created_at = '2026-12-02T17:03:02.778Z'
+text = '''I'm hoping that the gen 2 Duo has worked out the majority of the kinks, because I'm quite interested in picking one up (using Rex on it sounds pretty 👀)'''
+
+[posts.in_reply_to]
+uri = 'at://did:plc:inqg622bfagfglt5xqbibd3x/app.bsky.feed.post/3n3nvpvzsl22n'
+author_did = 'did:plc:inqg622bfagfglt5xqbibd3x'
+author_handle = 'davidbarsky.com'
+
+[[posts]]
+uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n3oy52c67k2v'
+created_at = '2026-12-02T14:33:15.693Z'
+text = 'Day 2'
+
+[posts.in_reply_to]
+uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n3oy4zvqqs2v'
+author_did = 'did:plc:i4mpbrvmprmuyqwum2odtfhz'
+author_handle = 'maxdeviant.com'
+
+[[posts]]
+uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n3oy4zvqqs2v'
+created_at = '2026-12-02T14:33:15.692Z'
+text = 'Day 1'
+
+[posts.in_reply_to]
+uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n3oy4zve2k2v'
+author_did = 'did:plc:i4mpbrvmprmuyqwum2odtfhz'
+author_handle = 'maxdeviant.com'
+
+[[posts]]
+uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n3oy4zve2k2v'
+created_at = '2026-12-02T14:33:15.691Z'
+text = '''
+Alright, I guess we're doing this.
+
+Given the train theme, I called my new AoC language "Boxcar".
+
+I'll be adding features gradually in order to solve each day's puzzles.
+
+🧵 for solutions.'''
+
+[[posts]]
 uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n3nu6q3tn226'
 created_at = '2026-12-02T03:49:57.821Z'
 text = '''
