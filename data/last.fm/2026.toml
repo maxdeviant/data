@@ -2,6 +2,18 @@
 name = 'cicada siren'
 artist = 'ERRA'
 album = 'Silence Outlives the Earth'
+listened_at = '2026-12-04T18:59:07Z'
+
+[[tracks]]
+name = 'Echo Sonata'
+artist = 'ERRA'
+album = 'Silence Outlives the Earth'
+listened_at = '2026-12-04T04:15:30Z'
+
+[[tracks]]
+name = 'cicada siren'
+artist = 'ERRA'
+album = 'Silence Outlives the Earth'
 listened_at = '2026-12-04T04:11:33Z'
 
 [[tracks]]

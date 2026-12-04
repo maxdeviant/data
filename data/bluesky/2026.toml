@@ -1,4 +1,9 @@
 [[posts]]
+uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n3txb27kif2m'
+created_at = '2026-12-04T14:00:54.479Z'
+text = 'Here are my top artists I listened to this last week! 🎸'
+
+[[posts]]
 uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n3szcqpsmc2f'
 created_at = '2026-12-04T05:05:00.093Z'
 text = 'Living up to your name.'
