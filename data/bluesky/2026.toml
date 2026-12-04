@@ -1,4 +1,57 @@
 [[posts]]
+uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n3szcqpsmc2f'
+created_at = '2026-12-04T05:05:00.093Z'
+text = 'Living up to your name.'
+
+[posts.in_reply_to]
+uri = 'at://did:plc:s5zwyygnkcdgblepvwused47/app.bsky.feed.post/3n3sykdabfk2s'
+author_did = 'did:plc:s5zwyygnkcdgblepvwused47'
+author_handle = 'elucidating.extradimensional.space'
+
+[[posts]]
+uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n3sygzj3ok2h'
+created_at = '2026-12-04T04:49:29.784Z'
+text = 'I think more people should be embedding Lisp for scripting!'
+
+[posts.in_reply_to]
+uri = 'at://did:plc:ml6hwrktvr7r5nhxs7f7eoz4/app.bsky.feed.post/3n3sy25scvs2u'
+author_did = 'did:plc:ml6hwrktvr7r5nhxs7f7eoz4'
+author_handle = 'alex.mcroberts.me'
+
+[[posts]]
+uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n3su5wz77s2e'
+created_at = '2026-12-04T03:32:50.211Z'
+text = '''
+I had one of my coworkers ask me the exact same thing today when I showed them the Rex announcement, and I have to assume it's to do with embeddability. 
+
+The Lua interpreter/runtime is on the order of a few hundred KB. Compare that to a few hundred MB for a TypeScript or Python runtime.'''
+
+[posts.in_reply_to]
+uri = 'at://did:plc:ml6hwrktvr7r5nhxs7f7eoz4/app.bsky.feed.post/3n3rulubpq22k'
+author_did = 'did:plc:ml6hwrktvr7r5nhxs7f7eoz4'
+author_handle = 'alex.mcroberts.me'
+
+[[posts]]
+uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n3st4wqvts26'
+created_at = '2026-12-04T03:14:22.643Z'
+text = 'Day 3'
+
+[posts.in_reply_to]
+uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n3oy52c67k2v'
+author_did = 'did:plc:i4mpbrvmprmuyqwum2odtfhz'
+author_handle = 'maxdeviant.com'
+
+[[posts]]
+uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n3rs5lmuzs2c'
+created_at = '2026-12-03T17:24:11.052Z'
+text = '''You're stuck with my ugly mug for yet another day!'''
+
+[posts.in_reply_to]
+uri = 'at://did:plc:4vvaxwovyg4yo4n7dyyncaiu/app.bsky.feed.post/3n3rramu2i22n'
+author_did = 'did:plc:4vvaxwovyg4yo4n7dyyncaiu'
+author_handle = 'thebadcode.com'
+
+[[posts]]
 uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n3rqxcaj522p'
 created_at = '2026-12-03T17:02:46.139Z'
 text = 'Love Phoebe 🖤'
