@@ -1,4 +1,19 @@
 [[posts]]
+uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n3v6d2gads2l'
+created_at = '2026-12-05T01:39:58.451Z'
+text = 'Day 4'
+
+[posts.in_reply_to]
+uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n3st4wqvts26'
+author_did = 'did:plc:i4mpbrvmprmuyqwum2odtfhz'
+author_handle = 'maxdeviant.com'
+
+[[posts]]
+uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n3uotcculs2d'
+created_at = '2026-12-04T21:02:43.731Z'
+text = '''I think I'm starting to develop spidey sense around when someone contributes code to my primary work repo with Sol instead of Opus, because the code is consistently worse and doesn't follow the repository's conventions.'''
+
+[[posts]]
 uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n3txb27kif2m'
 created_at = '2026-12-04T14:00:54.479Z'
 text = 'Here are my top artists I listened to this last week! 🎸'
