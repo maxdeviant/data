@@ -1,4 +1,17 @@
 [[posts]]
+uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n3z25rdyak2a'
+created_at = '2026-12-06T14:36:05.151Z'
+text = '''
+I keep chasing the feeling I got from watching it.
+
+Haven’t done a rewatch yet, so I have no idea how well it holds up the second time around. I fear the knowledge may spoil it.'''
+
+[posts.in_reply_to]
+uri = 'at://did:plc:n4765ftlk5sxhgd5low6rqbd/app.bsky.feed.post/3n3y4mgiwz222'
+author_did = 'did:plc:n4765ftlk5sxhgd5low6rqbd'
+author_handle = 'unormal.bsky.social'
+
+[[posts]]
 uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n3v6d2gads2l'
 created_at = '2026-12-05T01:39:58.451Z'
 text = 'Day 4'
