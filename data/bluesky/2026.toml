@@ -1,4 +1,19 @@
 [[posts]]
+uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n447zw4kqk2e'
+created_at = '2026-12-07T20:59:17.598Z'
+text = 'There’s gotta be some universal law about how smoke detectors always stop beeping (or have the beeps get spaced very far apart) as soon as you’re trying to pin it down to replace the battery.'
+
+[[posts]]
+uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n43yqtlkmc2s'
+created_at = '2026-12-07T18:48:56.766Z'
+text = '''I'll take a handful, if you're offering.'''
+
+[posts.in_reply_to]
+uri = 'at://did:plc:dqrcz4py2hrv4lzcs6ygoagj/app.bsky.feed.post/3n43yb5ypn42y'
+author_did = 'did:plc:dqrcz4py2hrv4lzcs6ygoagj'
+author_handle = 'fasterthanli.me'
+
+[[posts]]
 uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n3z25rdyak2a'
 created_at = '2026-12-06T14:36:05.151Z'
 text = '''
