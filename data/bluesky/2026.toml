@@ -1,4 +1,9 @@
 [[posts]]
+uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n4ax3way2s2s'
+created_at = '2026-12-09T18:02:39.871Z'
+text = '''It's a big day for GPUI!'''
+
+[[posts]]
 uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n447zw4kqk2e'
 created_at = '2026-12-07T20:59:17.598Z'
 text = 'There’s gotta be some universal law about how smoke detectors always stop beeping (or have the beeps get spaced very far apart) as soon as you’re trying to pin it down to replace the battery.'
