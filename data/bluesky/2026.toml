@@ -1,4 +1,22 @@
 [[posts]]
+uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n4dub67ons2c'
+created_at = '2026-12-10T21:49:53.979Z'
+text = '''
+I feel like I'm in dire need of "LLM acting as a linter". Would be for things that would be difficult to lint for with a traditional linter (e.g., following high-level patterns like "parse, don't validate").
+
+Has anyone built this?'''
+
+[[posts]]
+uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n4difvdbsk2c'
+created_at = '2026-12-10T18:17:47.530Z'
+text = 'wtb full Oxide rack at home (or in your friendly neighborhood colo)'
+
+[posts.in_reply_to]
+uri = 'at://did:plc:wamidydbgu3u6fk3yckaglnz/app.bsky.feed.post/3n4dcpb2ctk2g'
+author_did = 'did:plc:wamidydbgu3u6fk3yckaglnz'
+author_handle = 'philpax.me'
+
+[[posts]]
 uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n4ax3way2s2s'
 created_at = '2026-12-09T18:02:39.871Z'
 text = '''It's a big day for GPUI!'''
