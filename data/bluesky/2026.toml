@@ -1,4 +1,19 @@
 [[posts]]
+uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n4h2j7lhjs2f'
+created_at = '2026-12-12T04:19:45.511Z'
+text = 'Winterspring is quite... purple.'
+
+[[posts]]
+uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n4gxzo2ta22t'
+created_at = '2026-12-12T03:35:16.344Z'
+text = '''Whenever I think 404 can't post a worse take, they always manage to do just that.'''
+
+[posts.in_reply_to]
+uri = 'at://did:plc:s5zwyygnkcdgblepvwused47/app.bsky.feed.post/3n4frr6w5ac2z'
+author_did = 'did:plc:s5zwyygnkcdgblepvwused47'
+author_handle = 'elucidating.extradimensional.space'
+
+[[posts]]
 uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n4gcjsrwfk2q'
 created_at = '2026-12-11T21:10:35.844Z'
 text = 'And I’ll be sticking with Opus 5.5 until the pendulum swings back around.'
