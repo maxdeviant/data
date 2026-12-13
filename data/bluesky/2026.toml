@@ -1,4 +1,50 @@
 [[posts]]
+uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n4kvdqhpu22o'
+created_at = '2026-12-13T16:57:52.136Z'
+text = '"Aragorn son of Arathorn, the nine and thirtieth heir in the right line from Isildur, and yet more like Elendil than any before him."'
+
+[[posts]]
+uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n4ksoq3uoc26'
+created_at = '2026-12-13T16:10:19.622Z'
+text = '''
+Cool, that worked!
+
+Small piece of feedback: would be nice if the error message more clearly directed me towards what I needed to do. I thought that error was the result of uBlock Origin or some browser setting that I needed to change myself.'''
+
+[posts.in_reply_to]
+uri = 'at://did:plc:qfpnj4og54vl56wngdriaxug/app.bsky.feed.post/3n4ksjapxmk2j'
+author_did = 'did:plc:qfpnj4og54vl56wngdriaxug'
+author_handle = 'oppi.li'
+
+[[posts]]
+uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n4ksdg7v4226'
+created_at = '2026-12-13T16:04:00.168Z'
+text = 'Is this expected?'
+
+[posts.in_reply_to]
+uri = 'at://did:plc:qfpnj4og54vl56wngdriaxug/app.bsky.feed.post/3n4krtjxdbs2n'
+author_did = 'did:plc:qfpnj4og54vl56wngdriaxug'
+author_handle = 'oppi.li'
+
+[[posts]]
+uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n4kpwbqcn226'
+created_at = '2026-12-13T15:20:51.772Z'
+text = 'Time to grab my copy of "Domain-Driven Design" off the shelf again.'
+
+[[posts]]
+uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n4kn2llkbk2u'
+created_at = '2026-12-13T14:29:35.092Z'
+text = '''
+Maybe I should try this when prompting the LLMs…
+
+“Claude, we are going to address this mountain of security disclosures and we are *not* going to cry.”'''
+
+[posts.in_reply_to]
+uri = 'at://did:plc:3ohd5nodgvayjdegkhzayr6q/app.bsky.feed.post/3n4kmroiirk2e'
+author_did = 'did:plc:3ohd5nodgvayjdegkhzayr6q'
+author_handle = 'adamchalmers.com'
+
+[[posts]]
 uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n4irtuleuc2m'
 created_at = '2026-12-12T20:49:58.877Z'
 text = 'Ding!'

@@ -1,4 +1,16 @@
 [[tracks]]
+name = 'Echo Sonata'
+artist = 'ERRA'
+album = 'Silence Outlives the Earth'
+listened_at = '2026-12-13T14:37:00Z'
+
+[[tracks]]
+name = 'cicada siren'
+artist = 'ERRA'
+album = 'Silence Outlives the Earth'
+listened_at = '2026-12-13T14:33:03Z'
+
+[[tracks]]
 name = 'stelliform'
 artist = 'ERRA'
 album = 'Silence Outlives the Earth'
