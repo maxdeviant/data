@@ -1,4 +1,24 @@
 [[posts]]
+uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n4irtuleuc2m'
+created_at = '2026-12-12T20:49:58.877Z'
+text = 'Ding!'
+
+[[posts]]
+uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n4ince5zxk2l'
+created_at = '2026-12-12T19:28:36.254Z'
+text = 'Finally, Mount Hyjal.'
+
+[[posts]]
+uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n4i546uiws2q'
+created_at = '2026-12-12T14:38:49.520Z'
+text = 'Meanwhile I still haven’t switched it to “Mute” (although I have been seriously considering it, as of late).'
+
+[posts.in_reply_to]
+uri = 'at://did:plc:nbfjoeficjzf3pejpontvril/app.bsky.feed.post/3n4hcg4672522'
+author_did = 'did:plc:nbfjoeficjzf3pejpontvril'
+author_handle = 'astrra.space'
+
+[[posts]]
 uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n4h2j7lhjs2f'
 created_at = '2026-12-12T04:19:45.511Z'
 text = 'Winterspring is quite... purple.'
