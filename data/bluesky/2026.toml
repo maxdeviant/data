@@ -1,4 +1,98 @@
 [[posts]]
+uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n4od4abbfs2z'
+created_at = '2026-12-15T01:42:11.868Z'
+text = 'Holding you to it!'
+
+[posts.in_reply_to]
+uri = 'at://did:plc:ckaz32jwl6t2cno6fmuw2nhn/app.bsky.feed.post/3n4oceph6ls2v'
+author_did = 'did:plc:ckaz32jwl6t2cno6fmuw2nhn'
+author_handle = 'timkellogg.me'
+
+[[posts]]
+uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n4ocavfi6c2z'
+created_at = '2026-12-15T01:26:54.499Z'
+text = 'I wonder at what point (if ever, although “ever” is a long time) we’ll see something like Skydive running on an on-device model?'
+
+[posts.in_reply_to]
+uri = 'at://did:plc:ckaz32jwl6t2cno6fmuw2nhn/app.bsky.feed.post/3n4oboag6j22v'
+author_did = 'did:plc:ckaz32jwl6t2cno6fmuw2nhn'
+author_handle = 'timkellogg.me'
+
+[[posts]]
+uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n4o7zkpgk32m'
+created_at = '2026-12-15T00:47:00.926Z'
+text = 'Planning on an even bigger 2027 on @tangled.org 📈'
+
+[[posts]]
+uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n4nzt4n2xd2m'
+created_at = '2026-12-14T22:56:02.393Z'
+text = '''
+Agree that there are some massive unlocks for accessibility with this way of interacting with a computer.
+
+I did get a good giggle at the part where the guy is editing the shader code with a standard text editor window open and the model is editing the code by "hand". We've come full circle.'''
+
+[[posts]]
+uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n4nnudmkrd2m'
+created_at = '2026-12-14T19:21:58.369Z'
+text = 'Atporno'
+
+[posts.in_reply_to]
+uri = 'at://did:plc:xb2urvqt5f4zzccjs46hysbf/app.bsky.feed.post/3n4nhi4sxys2u'
+author_did = 'did:plc:xb2urvqt5f4zzccjs46hysbf'
+author_handle = 'cee.wtf'
+
+[[posts]]
+uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n4nnhojhgl2m'
+created_at = '2026-12-14T19:14:53.452Z'
+text = '''
+Email is a bit weirder, because even with read access it could see things like MFA codes or sign-in links from the inbox.
+
+I think there would at least need to be some form of auto-redaction that the mail provider offers on the content of the emails for stuff like that before the agent sees it.'''
+
+[posts.in_reply_to]
+uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n4nnhojhgk2m'
+author_did = 'did:plc:i4mpbrvmprmuyqwum2odtfhz'
+author_handle = 'maxdeviant.com'
+
+[[posts]]
+uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n4nnhojhgk2m'
+created_at = '2026-12-14T19:14:53.451Z'
+text = '''
+Calendar I could be okay with, under the following conditions:
+
+- Agent can read all my calendar events
+- Agent can write calendar events, if I'm the only invitee
+- Agent can *request* to write calendar events with external invitees'''
+
+[posts.in_reply_to]
+uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n4nnhof2sk2m'
+author_did = 'did:plc:i4mpbrvmprmuyqwum2odtfhz'
+author_handle = 'maxdeviant.com'
+
+[[posts]]
+uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n4nnhof2sk2m'
+created_at = '2026-12-14T19:14:53.450Z'
+text = '''
+I was trying out Claude Duet recently, and still feeling very weirded out by hooking up various services (email, calendar) to it.
+
+I think there needs to be a fundamental rethink here around permissions in terms of how you grant agents access to your stuff.'''
+
+[posts.in_reply_to]
+uri = 'at://did:plc:ctphcgyhnllfluywokibtrgb/app.bsky.feed.post/3n4nmd43h4c26'
+author_did = 'did:plc:ctphcgyhnllfluywokibtrgb'
+author_handle = 'davidcrespo.bsky.social'
+
+[[posts]]
+uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n4ndno6sbc2h'
+created_at = '2026-12-14T16:19:17.153Z'
+text = 'I might have to go get in a bucket...'
+
+[posts.in_reply_to]
+uri = 'at://did:plc:gq4fo3u6tqzzdkjlwzpb23tj/app.bsky.feed.post/3n4n7ylusn22e'
+author_did = 'did:plc:gq4fo3u6tqzzdkjlwzpb23tj'
+author_handle = 'dame.is'
+
+[[posts]]
 uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n4kvdqhpu22o'
 created_at = '2026-12-13T16:57:52.136Z'
 text = '"Aragorn son of Arathorn, the nine and thirtieth heir in the right line from Isildur, and yet more like Elendil than any before him."'
