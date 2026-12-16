@@ -1,4 +1,52 @@
 [[tracks]]
+name = 'Roses'
+artist = 'Banks Arcade'
+album = 'Roses'
+listened_at = '2026-12-15T22:15:50Z'
+
+[[tracks]]
+name = 'No Encores in a Swan Song'
+artist = 'Blind Channel'
+album = 'Painstream'
+listened_at = '2026-12-15T22:12:46Z'
+
+[[tracks]]
+name = 'Forever Yours'
+artist = 'Resolve'
+album = 'Between Me and The Machine'
+listened_at = '2026-12-15T22:08:08Z'
+
+[[tracks]]
+name = 'MR. nobody'
+artist = 'Jagwar Twin'
+album = 'MR. nobody'
+listened_at = '2026-12-15T22:04:58Z'
+
+[[tracks]]
+name = 'DEEPSEEK'
+artist = 'Grimes'
+album = '爱'
+listened_at = '2026-12-15T22:00:09Z'
+
+[[tracks]]
+name = 'cicada siren'
+artist = 'ERRA'
+album = 'Silence Outlives the Earth'
+listened_at = '2026-12-15T21:56:11Z'
+
+[[tracks]]
+name = 'SplitScreen'
+artist = 'South Arcade'
+album = 'SplitScreen'
+listened_at = '2026-12-15T21:52:59Z'
+
+[[tracks]]
+name = 'SplitScreen'
+artist = 'South Arcade'
+album = 'SplitScreen'
+listened_at = '2026-12-15T15:43:59Z'
+
+[[tracks]]
 name = 'SplitScreen'
 artist = 'South Arcade'
 album = 'SplitScreen'

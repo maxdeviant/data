@@ -1,4 +1,32 @@
 [[posts]]
+uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n4qqx22f222z'
+created_at = '2026-12-16T00:55:09.440Z'
+text = 'What’s driving the switch?'
+
+[posts.in_reply_to]
+uri = 'at://did:plc:4filgs73k7oxroktdu5g2lk6/app.bsky.feed.post/3n4qnuepgus2j'
+author_did = 'did:plc:4filgs73k7oxroktdu5g2lk6'
+author_handle = 'nickgerace.dev'
+
+[[posts]]
+uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n4q4v2roil2m'
+created_at = '2026-12-15T18:56:08.259Z'
+text = '''It's so exhausting looking at code and having no idea if you're the first person who actually took the time to look at it.'''
+
+[[posts]]
+uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n4pyv7uetk2z'
+created_at = '2026-12-15T17:44:38.622Z'
+text = '''
+I knew this sounded familiar.
+
+Caught this bot back in October. Seems like “dead internet theory” is one of its search terms.'''
+
+[posts.in_reply_to]
+uri = 'at://did:plc:zntngpowgd6rorjt3haywj36/app.bsky.feed.post/3n4orjvqrrn22'
+author_did = 'did:plc:zntngpowgd6rorjt3haywj36'
+author_handle = 'aly.gg'
+
+[[posts]]
 uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n4od4abbfs2z'
 created_at = '2026-12-15T01:42:11.868Z'
 text = 'Holding you to it!'
