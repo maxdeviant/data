@@ -1,4 +1,16 @@
 [[tracks]]
+name = 'ASHES'
+artist = 'Anberlin'
+album = 'CURRENCY'
+listened_at = '2026-12-16T15:09:01Z'
+
+[[tracks]]
+name = 'Juneau'
+artist = 'Floya'
+album = 'Juneau'
+listened_at = '2026-12-15T22:19:42Z'
+
+[[tracks]]
 name = 'Roses'
 artist = 'Banks Arcade'
 album = 'Roses'
