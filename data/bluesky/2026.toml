@@ -1,4 +1,29 @@
 [[posts]]
+uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n4x5rp652h2l'
+created_at = '2026-12-18T14:00:46.797Z'
+text = 'Here are my top artists I listened to this last week! 🎸'
+
+[[posts]]
+uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n4x4mqixt22w'
+created_at = '2026-12-18T13:40:07.221Z'
+text = 'Thank you, mine too! Though I can claim just a small piece of responsibility in making Zed what it is 🙂'
+
+[posts.in_reply_to]
+uri = 'at://did:plc:n5p5m3jlyxaee6orxiswsmwo/app.bsky.feed.post/3n4x3ibtjvk2u'
+author_did = 'did:plc:n5p5m3jlyxaee6orxiswsmwo'
+author_handle = 'esteve.so'
+
+[[posts]]
+uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n4x3a5pftc2w'
+created_at = '2026-12-18T13:15:11.105Z'
+text = 'Thanks for doing this!'
+
+[posts.in_reply_to]
+uri = 'at://did:plc:n5p5m3jlyxaee6orxiswsmwo/app.bsky.feed.post/3n4wu2mf4hc2g'
+author_did = 'did:plc:n5p5m3jlyxaee6orxiswsmwo'
+author_handle = 'esteve.so'
+
+[[posts]]
 uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n4w2rduywc2b'
 created_at = '2026-12-18T03:34:14.532Z'
 text = 'Inter for fascists.'
