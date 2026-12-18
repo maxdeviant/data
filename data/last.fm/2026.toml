@@ -1,4 +1,22 @@
 [[tracks]]
+name = 'Modern Age Blasphemy'
+artist = 'The Narrator'
+album = 'Phosphor'
+listened_at = '2026-12-18T01:10:59Z'
+
+[[tracks]]
+name = 'Aurora'
+artist = 'The Narrator'
+album = 'Phosphor'
+listened_at = '2026-12-18T01:07:38Z'
+
+[[tracks]]
+name = 'Phosphor'
+artist = 'The Narrator'
+album = 'Phosphor'
+listened_at = '2026-12-18T01:05:20Z'
+
+[[tracks]]
 name = 'Meet Matt Stryker'
 artist = 'Carpenter Brut'
 album = 'Trilogy'
