@@ -1,4 +1,14 @@
 [[posts]]
+uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n52glcojpc2m'
+created_at = '2026-12-19T21:16:15.801Z'
+text = 'Next time, on youtube.com/@fasterthanlime ...'
+
+[posts.in_reply_to]
+uri = 'at://did:plc:dqrcz4py2hrv4lzcs6ygoagj/app.bsky.feed.post/3n52fkde4f22v'
+author_did = 'did:plc:dqrcz4py2hrv4lzcs6ygoagj'
+author_handle = 'fasterthanli.me'
+
+[[posts]]
 uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n4zpqeyctc2x'
 created_at = '2026-12-19T14:27:29.927Z'
 text = 'Yep, I still do read the code—both my own and my coworkers’—and I routinely find things that make me say “did anyone read this?”'
