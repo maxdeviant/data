@@ -1,4 +1,28 @@
 [[tracks]]
+name = 'Dazzle'
+artist = 'Hundredth'
+album = 'Faded Splendor'
+listened_at = '2026-12-19T01:12:07Z'
+
+[[tracks]]
+name = 'Glimmer'
+artist = 'Hundredth'
+album = 'Faded Splendor'
+listened_at = '2026-12-19T01:08:30Z'
+
+[[tracks]]
+name = 'F.A.M.O.U.S'
+artist = 'South Arcade'
+album = 'SplitScreen'
+listened_at = '2026-12-19T01:04:48Z'
+
+[[tracks]]
+name = 'Blur'
+artist = 'Hundredth'
+album = 'Faded Splendor'
+listened_at = '2026-12-19T01:04:48Z'
+
+[[tracks]]
 name = 'Modern Age Blasphemy'
 artist = 'The Narrator'
 album = 'Phosphor'
