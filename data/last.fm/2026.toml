@@ -1,4 +1,34 @@
 [[tracks]]
+name = 'DEADMEAT'
+artist = 'South Arcade'
+album = 'SplitScreen'
+listened_at = '2026-12-20T20:20:18Z'
+
+[[tracks]]
+name = 'F.A.M.O.U.S'
+artist = 'South Arcade'
+album = 'SplitScreen'
+listened_at = '2026-12-20T20:16:57Z'
+
+[[tracks]]
+name = 'SplitScreen'
+artist = 'South Arcade'
+album = 'SplitScreen'
+listened_at = '2026-12-20T20:13:45Z'
+
+[[tracks]]
+name = 'iii. twilight in the reflection of dreams'
+artist = 'ERRA'
+album = 'Silence Outlives the Earth'
+listened_at = '2026-12-20T17:01:24Z'
+
+[[tracks]]
+name = 'ii. in the gut of the wolf'
+artist = 'ERRA'
+album = 'Silence Outlives the Earth'
+listened_at = '2026-12-20T16:57:53Z'
+
+[[tracks]]
 name = 'i. the many names of god'
 artist = 'ERRA'
 album = 'Silence Outlives the Earth'

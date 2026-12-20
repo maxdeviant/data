@@ -1,4 +1,29 @@
 [[posts]]
+uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n54oeb6dg222'
+created_at = '2026-12-20T18:40:48.753Z'
+text = 'Thank you and Godspeed 🫡'
+
+[posts.in_reply_to]
+uri = 'at://did:plc:qfpnj4og54vl56wngdriaxug/app.bsky.feed.post/3n54obmicpk2u'
+author_did = 'did:plc:qfpnj4og54vl56wngdriaxug'
+author_handle = 'oppi.li'
+
+[[posts]]
+uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n54na47wmk26'
+created_at = '2026-12-20T18:20:35.601Z'
+text = 'Uhh, something up with private repos on @tangled.org?'
+
+[[posts]]
+uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n54l3k7xds22'
+created_at = '2026-12-20T17:42:15.025Z'
+text = 'One of the first things I thought of early on in the hbomberguy video.'
+
+[posts.in_reply_to]
+uri = 'at://did:plc:7x6rtuenkuvxq3zsvffp2ide/app.bsky.feed.post/3n544rzeh4c2x'
+author_did = 'did:plc:7x6rtuenkuvxq3zsvffp2ide'
+author_handle = 'plushie.holdings'
+
+[[posts]]
 uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n52yjp6bq226'
 created_at = '2026-12-20T02:37:29.143Z'
 text = 'Happy hbomberguy day, to all those who observe!'
