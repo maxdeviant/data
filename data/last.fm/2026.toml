@@ -1,4 +1,40 @@
 [[tracks]]
+name = 'i. the many names of god'
+artist = 'ERRA'
+album = 'Silence Outlives the Earth'
+listened_at = '2026-12-20T16:54:47Z'
+
+[[tracks]]
+name = 'spiral (of liminal infinity)'
+artist = 'ERRA'
+album = 'Silence Outlives the Earth'
+listened_at = '2026-12-20T16:12:58Z'
+
+[[tracks]]
+name = 'lucid threshold'
+artist = 'ERRA'
+album = 'Silence Outlives the Earth'
+listened_at = '2026-12-20T16:09:09Z'
+
+[[tracks]]
+name = 'Echo Sonata'
+artist = 'ERRA'
+album = 'Silence Outlives the Earth'
+listened_at = '2026-12-20T16:04:41Z'
+
+[[tracks]]
+name = 'cicada siren'
+artist = 'ERRA'
+album = 'Silence Outlives the Earth'
+listened_at = '2026-12-20T16:00:44Z'
+
+[[tracks]]
+name = 'Stasis'
+artist = 'The Narrator'
+album = 'Phosphor'
+listened_at = '2026-12-19T04:00:21Z'
+
+[[tracks]]
 name = 'Dazzle'
 artist = 'Hundredth'
 album = 'Faded Splendor'
