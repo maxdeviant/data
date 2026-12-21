@@ -1,4 +1,14 @@
 [[posts]]
+uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n55kgilegs2m'
+created_at = '2026-12-21T03:03:08.399Z'
+text = 'Everyone on the nice list gets normal Opus 5.6, and those on the naughty list get Opus 5.6 with AI research safeguards.'
+
+[posts.in_reply_to]
+uri = 'at://did:plc:ckaz32jwl6t2cno6fmuw2nhn/app.bsky.feed.post/3n55js5f3ak23'
+author_did = 'did:plc:ckaz32jwl6t2cno6fmuw2nhn'
+author_handle = 'timkellogg.me'
+
+[[posts]]
 uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n54oeb6dg222'
 created_at = '2026-12-20T18:40:48.753Z'
 text = 'Thank you and Godspeed 🫡'

@@ -1,4 +1,82 @@
 [[tracks]]
+name = 'January'
+artist = 'Hearth'
+album = 'January'
+listened_at = '2026-12-21T04:34:51Z'
+
+[[tracks]]
+name = 'December Song'
+artist = 'Birdtalker'
+album = 'December Song'
+listened_at = '2026-12-21T04:30:58Z'
+
+[[tracks]]
+name = 'God I Hope This Year Is Better Than the Last'
+artist = 'SYML'
+album = 'God I Hope This Year Is Better Than The Last'
+listened_at = '2026-12-21T04:24:14Z'
+
+[[tracks]]
+name = 'Prayer In Open D'
+artist = 'Phoebe Bridgers'
+album = 'To Emmylou'
+listened_at = '2026-12-21T04:20:27Z'
+
+[[tracks]]
+name = 'Hark!'
+artist = '''Tow'rs'''
+album = 'The Holly & the Ivy'
+listened_at = '2026-12-21T04:14:38Z'
+
+[[tracks]]
+name = 'Come Thou Fount of Every Blessing'
+artist = 'Sufjan Stevens'
+album = 'Songs For Christmas'
+listened_at = '2026-12-21T04:12:09Z'
+
+[[tracks]]
+name = 'Anything'
+artist = 'Phoebe Bridgers'
+album = 'anything'
+listened_at = '2026-12-21T04:06:22Z'
+
+[[tracks]]
+name = 'Calico Christmas'
+artist = 'Lana Del Rey'
+album = 'Calico Christmas'
+listened_at = '2026-12-21T04:01:30Z'
+
+[[tracks]]
+name = 'Walking in the Air'
+artist = 'Mimicking Birds'
+album = 'Walking in the Air'
+listened_at = '2026-12-21T03:57:11Z'
+
+[[tracks]]
+name = '''Merry Christmas, Please Don't Call'''
+artist = 'Bleachers'
+album = '''Merry Christmas, Please Don't Call'''
+listened_at = '2026-12-21T03:53:49Z'
+
+[[tracks]]
+name = 'Come Thou Long Expected Jesus'
+artist = 'Hillside Recording'
+album = 'Come Thou Long Expected Jesus'
+listened_at = '2026-12-21T03:51:06Z'
+
+[[tracks]]
+name = 'O Come Let Us Adore Him/The Blessing'
+artist = 'The War Within'
+album = 'O Come Let Us Adore Him/The Blessing'
+listened_at = '2026-12-21T03:49:12Z'
+
+[[tracks]]
+name = 'Superman'
+artist = 'South Arcade'
+album = 'SplitScreen'
+listened_at = '2026-12-20T20:23:10Z'
+
+[[tracks]]
 name = 'DEADMEAT'
 artist = 'South Arcade'
 album = 'SplitScreen'
