@@ -1,4 +1,17 @@
 [[posts]]
+uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n56pbknajc22'
+created_at = '2026-12-21T14:02:31.232Z'
+text = '''
+Looks great!
+
+I did find the wrapping here amusing. The “D:” looks like a text emoticon; I thought you were upset/worried about the choice 😆'''
+
+[posts.in_reply_to]
+uri = 'at://did:plc:6hekxfrgluropwqfpnwhn5y3/app.bsky.feed.post/3n56cp2lvgk2o'
+author_did = 'did:plc:6hekxfrgluropwqfpnwhn5y3'
+author_handle = 'tobias.bieniek.cloud'
+
+[[posts]]
 uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n55kgilegs2m'
 created_at = '2026-12-21T03:03:08.399Z'
 text = 'Everyone on the nice list gets normal Opus 5.6, and those on the naughty list get Opus 5.6 with AI research safeguards.'

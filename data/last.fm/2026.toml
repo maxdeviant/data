@@ -1,4 +1,16 @@
 [[tracks]]
+name = 'Snow'
+artist = 'Lisa Hannigan'
+album = 'At Swim'
+listened_at = '2026-12-21T04:40:57Z'
+
+[[tracks]]
+name = 'Edelweiss'
+artist = 'Aaron Espe'
+album = 'This Time of the Year'
+listened_at = '2026-12-21T04:38:25Z'
+
+[[tracks]]
 name = 'January'
 artist = 'Hearth'
 album = 'January'
