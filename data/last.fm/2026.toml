@@ -1,4 +1,64 @@
 [[tracks]]
+name = 'Hark!'
+artist = '''Tow'rs'''
+album = 'The Holly & the Ivy'
+listened_at = '2026-12-21T22:14:21Z'
+
+[[tracks]]
+name = 'Walking in the Air'
+artist = 'Mimicking Birds'
+album = 'Walking in the Air'
+listened_at = '2026-12-21T22:10:03Z'
+
+[[tracks]]
+name = 'Lo How a Rose Is Blooming'
+artist = '''Tow'rs'''
+album = 'The Holly & the Ivy'
+listened_at = '2026-12-21T22:04:32Z'
+
+[[tracks]]
+name = 'Noel'
+artist = '''Tow'rs'''
+album = 'The Holly & the Ivy'
+listened_at = '2026-12-21T18:51:08Z'
+
+[[tracks]]
+name = 'Softer on My Mind'
+artist = '''Tow'rs'''
+album = 'The Holly & the Ivy'
+listened_at = '2026-12-21T18:46:08Z'
+
+[[tracks]]
+name = 'The Holly & the Ivy'
+artist = '''Tow'rs'''
+album = 'The Holly & the Ivy'
+listened_at = '2026-12-21T18:01:40Z'
+
+[[tracks]]
+name = 'Curious Woman'
+artist = '''Tow'rs'''
+album = 'The Holly & the Ivy'
+listened_at = '2026-12-21T17:25:26Z'
+
+[[tracks]]
+name = 'Hark!'
+artist = '''Tow'rs'''
+album = 'The Holly & the Ivy'
+listened_at = '2026-12-21T17:20:58Z'
+
+[[tracks]]
+name = 'Swaying Evergreens'
+artist = '''Tow'rs'''
+album = 'The Holly & the Ivy'
+listened_at = '2026-12-21T16:58:01Z'
+
+[[tracks]]
+name = 'It Came Upon a Midnight Clear'
+artist = '''Tow'rs'''
+album = 'The Holly & the Ivy'
+listened_at = '2026-12-21T16:53:15Z'
+
+[[tracks]]
 name = 'Snow'
 artist = 'Lisa Hannigan'
 album = 'At Swim'

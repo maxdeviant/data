@@ -1,4 +1,30 @@
 [[posts]]
+uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n57jzxpx5s2k'
+created_at = '2026-12-21T22:01:27.547Z'
+text = 'What incredibly opportune timing!'
+
+[[posts]]
+uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n57ip7xbis2m'
+created_at = '2026-12-21T21:37:33.335Z'
+text = '''
+What's even weirder is that, in certain scenarios, I *can* see the blocker's handle in a reply thread.
+
+In this case, it's a mutual replying to another mutual who replied to the blocker:'''
+
+[posts.in_reply_to]
+uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n57ifdlcpc2m'
+author_did = 'did:plc:i4mpbrvmprmuyqwum2odtfhz'
+author_handle = 'maxdeviant.com'
+
+[[posts]]
+uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n57ifdlcpc2m'
+created_at = '2026-12-21T21:32:01.594Z'
+text = '''
+It's kind of annoying that the Bluesky blocked UX doesn't give you an indication of who the blocker is.
+
+Like I'll see one of my mutuals replying to a post and I can just see it's blocked, but I can't go "ohh, they're arguing with that person".'''
+
+[[posts]]
 uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n56pbknajc22'
 created_at = '2026-12-21T14:02:31.232Z'
 text = '''
