@@ -1,4 +1,52 @@
 [[posts]]
+uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n5bt2y6ckc2b'
+created_at = '2026-12-22T19:48:24.725Z'
+text = '''Can't believe this is the timeline we're living in.'''
+
+[posts.in_reply_to]
+uri = 'at://did:plc:wamidydbgu3u6fk3yckaglnz/app.bsky.feed.post/3n5bsonhb6s2m'
+author_did = 'did:plc:wamidydbgu3u6fk3yckaglnz'
+author_handle = 'philpax.me'
+
+[[posts]]
+uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n5bplseafk2g'
+created_at = '2026-12-22T18:46:14.086Z'
+text = 'Maybe they should have used LLMs to audit and fix security vulnerabilities in the Forgejo codebase?'
+
+[[posts]]
+uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n5bgg4wrg22g'
+created_at = '2026-12-22T16:02:00.177Z'
+text = '''
+Very thankful that my family is relatively normal about AI.
+
+Wish I could say the same about people on Bluesky…'''
+
+[posts.in_reply_to]
+uri = 'at://did:plc:4vvaxwovyg4yo4n7dyyncaiu/app.bsky.feed.post/3n5beoeib5c2n'
+author_did = 'did:plc:4vvaxwovyg4yo4n7dyyncaiu'
+author_handle = 'thebadcode.com'
+
+[[posts]]
+uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n5becefrak2g'
+created_at = '2026-12-22T15:24:06.307Z'
+text = 'Is this what personal growth looks like?'
+
+[posts.in_reply_to]
+uri = 'at://did:plc:3danwc67lo7obz2fmdg6jxcr/app.bsky.feed.post/3n5be77vids22'
+author_did = 'did:plc:3danwc67lo7obz2fmdg6jxcr'
+author_handle = 'steveklabnik.com'
+
+[[posts]]
+uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n5b7nd3d7c2g'
+created_at = '2026-12-22T14:00:45.304Z'
+text = 'They gotta know if they can show you the mature repos.'
+
+[posts.in_reply_to]
+uri = 'at://did:plc:zviscnpwyvj6y32agi5davn5/app.bsky.feed.post/3n5axixdpaw2s'
+author_did = 'did:plc:zviscnpwyvj6y32agi5davn5'
+author_handle = 'isaaccorbrey.com'
+
+[[posts]]
 uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n57xoz75522b'
 created_at = '2026-12-22T02:05:52.380Z'
 text = '''
