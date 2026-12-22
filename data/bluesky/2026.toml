@@ -1,4 +1,25 @@
 [[posts]]
+uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n57xoz75522b'
+created_at = '2026-12-22T02:05:52.380Z'
+text = '''
+I saw this and thought this was about Orca, the agent orchestrator...
+
+Do I have AI psychosis?'''
+
+[[posts]]
+uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n57wuobczk2b'
+created_at = '2026-12-22T01:51:08.502Z'
+text = '''
+Relocated from my Mac mini at my desk to my MacBook Air in the living room for the evening and was very confused when I ran a command that needed Keychain access, but I couldn't find the popup anywhere.
+
+Forgot I was connected to my Mac mini in a Rex session 😅'''
+
+[[posts]]
+uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n57o5syocs2m'
+created_at = '2026-12-21T23:15:11.776Z'
+text = 'Whoa, this is sick!'
+
+[[posts]]
 uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n57jzxpx5s2k'
 created_at = '2026-12-21T22:01:27.547Z'
 text = 'What incredibly opportune timing!'
