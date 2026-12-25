@@ -1,4 +1,24 @@
 [[posts]]
+uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n5hepbdfxc2l'
+created_at = '2026-12-25T00:47:17.710Z'
+text = '''And now time to watch the most faithful adaptation of Dickens' "A Christmas Carol":'''
+
+[[posts]]
+uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n5h4sg22kk2s'
+created_at = '2026-12-24T22:25:53.387Z'
+text = 'Yea, true.'
+
+[posts.in_reply_to]
+uri = 'at://did:plc:ckaz32jwl6t2cno6fmuw2nhn/app.bsky.feed.post/3n5gbhnk2ak2d'
+author_did = 'did:plc:ckaz32jwl6t2cno6fmuw2nhn'
+author_handle = 'timkellogg.me'
+
+[[posts]]
+uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n5gzbtykhk2l'
+created_at = '2026-12-24T21:22:56.366Z'
+text = 'I think "White Christmas" is definitely up there in terms of my favorite Christmas films.'
+
+[[posts]]
 uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n5gar24bbk2s'
 created_at = '2026-12-24T14:04:02.551Z'
 text = 'Are we getting AGI for Christmas?'
