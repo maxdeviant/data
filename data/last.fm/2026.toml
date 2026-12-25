@@ -1,4 +1,34 @@
 [[tracks]]
+name = 'I Saw Three Ships'
+artist = 'Winston Church'
+album = 'A Winston Church Christmas'
+listened_at = '2026-12-25T16:16:53Z'
+
+[[tracks]]
+name = 'Angels We Have Heard'
+artist = 'Summer Fallow'
+album = 'Angels We Have Heard'
+listened_at = '2026-12-25T16:13:29Z'
+
+[[tracks]]
+name = 'Winter Light - Solo Piano Version'
+artist = 'Elliott Jack Sansom'
+album = 'Winter Light (Solo Piano Version)'
+listened_at = '2026-12-25T16:11:19Z'
+
+[[tracks]]
+name = 'We Three Kings'
+artist = 'Elias Braun'
+album = 'Prepared For Christmas'
+listened_at = '2026-12-25T16:09:31Z'
+
+[[tracks]]
+name = 'Have Yourself a Merry Little Christmas'
+artist = 'Kendra Logozar'
+album = 'Have Yourself a Merry Little Christmas'
+listened_at = '2026-12-25T04:45:01Z'
+
+[[tracks]]
 name = 'Ave Maria (Arr. for Piano by Jesse David Brown)'
 artist = 'Franz Schubert'
 album = 'Ave Maria (Arr. for Piano by Jesse David Brown)'

@@ -1,4 +1,32 @@
 [[posts]]
+uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n5ir2alujc2s'
+created_at = '2026-12-25T14:00:50.069Z'
+text = 'Here are my top artists I listened to this last week! 🎸'
+
+[[posts]]
+uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n5iqclpahs2s'
+created_at = '2026-12-25T13:47:37.028Z'
+text = 'Been awake since 8am and have been fighting the urge to send my usual “Merry Christmas” texts to my contact list at such an hour.'
+
+[[posts]]
+uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n5iq6f62ts2s'
+created_at = '2026-12-25T13:45:15.956Z'
+text = 'It’s a Christmas miracle!'
+
+[posts.in_reply_to]
+uri = 'at://did:plc:dqrcz4py2hrv4lzcs6ygoagj/app.bsky.feed.post/3n5iowgdk652j'
+author_did = 'did:plc:dqrcz4py2hrv4lzcs6ygoagj'
+author_handle = 'fasterthanli.me'
+
+[[posts]]
+uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n5ipqbdmwc2s'
+created_at = '2026-12-25T13:37:22.181Z'
+text = '''
+Merry Christmas, everyone!
+
+May your days be merry and bright.'''
+
+[[posts]]
 uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n5hjzyftfs2b'
 created_at = '2026-12-25T02:22:46.171Z'
 text = '''
