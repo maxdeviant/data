@@ -1,4 +1,14 @@
 [[posts]]
+uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n5k3bymi422s'
+created_at = '2026-12-26T02:36:47.913Z'
+text = 'Thanks, I hate it.'
+
+[posts.in_reply_to]
+uri = 'at://did:plc:ht4v7ms76njx5mlit7lwlrdw/app.bsky.feed.post/3n5k2wdt4ts2l'
+author_did = 'did:plc:ht4v7ms76njx5mlit7lwlrdw'
+author_handle = 'asap.systems'
+
+[[posts]]
 uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n5ir2alujc2s'
 created_at = '2026-12-25T14:00:50.069Z'
 text = 'Here are my top artists I listened to this last week! 🎸'

@@ -1,4 +1,58 @@
 [[tracks]]
+name = 'Maybe This Christmas'
+artist = 'Cover Me With Ivory'
+album = 'Maybe This Christmas'
+listened_at = '2026-12-26T01:49:39Z'
+
+[[tracks]]
+name = '''A Long Winter's Nap'''
+artist = 'Jesse Brown'
+album = '''A Long Winter's Nap'''
+listened_at = '2026-12-26T01:46:57Z'
+
+[[tracks]]
+name = '''Once in Royal David's City'''
+artist = 'Matamatix'
+album = '''Once in Royal David's City'''
+listened_at = '2026-12-26T01:45:23Z'
+
+[[tracks]]
+name = ''''twas in the Moon of Wintertime(the Huron Christmas Carol)'''
+artist = 'Jesse Brown'
+album = 'December'
+listened_at = '2026-12-26T01:42:54Z'
+
+[[tracks]]
+name = 'O Holy Night - felted piano version'
+artist = 'Elias Braun'
+album = 'O Holy Night (felted piano version)'
+listened_at = '2026-12-26T01:40:31Z'
+
+[[tracks]]
+name = 'Winter Wonderland'
+artist = 'Rick Gallagher Project'
+album = 'Upright Sketches, Holiday Classics'
+listened_at = '2026-12-26T01:37:19Z'
+
+[[tracks]]
+name = 'Coventry Carol'
+artist = 'Elias Braun'
+album = 'Prepared For Christmas'
+listened_at = '2026-12-26T01:35:46Z'
+
+[[tracks]]
+name = 'O Christmas Tree'
+artist = 'Sarah Watson'
+album = 'O Christmas Tree'
+listened_at = '2026-12-26T01:33:47Z'
+
+[[tracks]]
+name = 'What Child Is This?'
+artist = 'Peter Elias'
+album = 'What Child Is This?'
+listened_at = '2026-12-25T16:19:28Z'
+
+[[tracks]]
 name = 'I Saw Three Ships'
 artist = 'Winston Church'
 album = 'A Winston Church Christmas'
