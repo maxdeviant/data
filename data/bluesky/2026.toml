@@ -1,4 +1,32 @@
 [[posts]]
+uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n5oe7ivehs2m'
+created_at = '2026-12-27T19:27:06.946Z'
+text = 'Woooo!'
+
+[posts.in_reply_to]
+uri = 'at://did:plc:dqrcz4py2hrv4lzcs6ygoagj/app.bsky.feed.post/3n5odb6sfad2z'
+author_did = 'did:plc:dqrcz4py2hrv4lzcs6ygoagj'
+author_handle = 'fasterthanli.me'
+
+[[posts]]
+uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n5nttxgepk2b'
+created_at = '2026-12-27T14:34:19.663Z'
+text = '''Existing in the liminal space between Christmas and New Year's.'''
+
+[[posts]]
+uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n5ntcuwu4s2b'
+created_at = '2026-12-27T14:24:46.632Z'
+text = '''
+Nice!
+
+Definitely feeling in the same boat with regards to side projects and work. The standards I hold myself to are much higher for the latter, and I'm still figuring out how to use models to increase my leverage while maintaining an exacting quality bar.'''
+
+[posts.in_reply_to]
+uri = 'at://did:plc:ctphcgyhnllfluywokibtrgb/app.bsky.feed.post/3n5nsvfcd5k2x'
+author_did = 'did:plc:ctphcgyhnllfluywokibtrgb'
+author_handle = 'davidcrespo.bsky.social'
+
+[[posts]]
 uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n5m2x2hxgs2s'
 created_at = '2026-12-26T21:36:00.240Z'
 text = 'Time to post on Missed Connections.'
