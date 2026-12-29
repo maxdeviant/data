@@ -1,4 +1,14 @@
 [[posts]]
+uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n5rwmumpnk2g'
+created_at = '2026-12-29T05:34:42.020Z'
+text = 'Yes (to both the Linux DE and the spice).'
+
+[posts.in_reply_to]
+uri = 'at://did:plc:vy2djvziq2td3fyjg6nqs7i5/app.bsky.feed.post/3n5rsmzsvd22x'
+author_did = 'did:plc:vy2djvziq2td3fyjg6nqs7i5'
+author_handle = 'falls.foryou.fast'
+
+[[posts]]
 uri = 'at://did:plc:i4mpbrvmprmuyqwum2odtfhz/app.bsky.feed.post/3n5qchjglp22m'
 created_at = '2026-12-28T14:01:07.940Z'
 text = 'I fear this is what will happen when I sit down to write mine.'
