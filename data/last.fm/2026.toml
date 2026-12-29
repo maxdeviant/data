@@ -1,4 +1,304 @@
 [[tracks]]
+name = 'Luminary'
+artist = 'Gaerea'
+album = 'Loss'
+listened_at = '2026-12-29T21:12:42Z'
+
+[[tracks]]
+name = 'The Parting Glass'
+artist = 'Waldgeflüster'
+album = 'Knochengesänge'
+listened_at = '2026-12-29T21:07:59Z'
+
+[[tracks]]
+name = 'Knochengesang'
+artist = 'Waldgeflüster'
+album = 'Knochengesänge'
+listened_at = '2026-12-29T20:53:16Z'
+
+[[tracks]]
+name = 'Lethe - Der Fluch des Schaffenden'
+artist = 'Waldgeflüster'
+album = 'Knochengesänge'
+listened_at = '2026-12-29T20:43:45Z'
+
+[[tracks]]
+name = 'Von Hypnos und Thanatos'
+artist = 'Waldgeflüster'
+album = 'Knochengesänge'
+listened_at = '2026-12-29T20:35:12Z'
+
+[[tracks]]
+name = 'Der kleinste König und sein Architekt'
+artist = 'Waldgeflüster'
+album = 'Knochengesänge'
+listened_at = '2026-12-29T20:25:56Z'
+
+[[tracks]]
+name = 'Bamberg, 20. Juni'
+artist = 'Waldgeflüster'
+album = 'Knochengesänge'
+listened_at = '2026-12-29T20:15:26Z'
+
+[[tracks]]
+name = 'Krähenpsalme'
+artist = 'Waldgeflüster'
+album = 'Knochengesänge'
+listened_at = '2026-12-29T20:07:11Z'
+
+[[tracks]]
+name = 'It Takes Two'
+artist = 'Jutes'
+album = 'Dilworth'
+listened_at = '2026-12-29T20:04:02Z'
+
+[[tracks]]
+name = 'Backburner'
+artist = 'Firebrand'
+album = 'Backburner'
+listened_at = '2026-12-29T20:00:55Z'
+
+[[tracks]]
+name = 'Bringing Down The Nation 2.0'
+artist = 'Crying Vessel'
+album = 'Bringing Down The Nation 2.0'
+listened_at = '2026-12-29T19:57:27Z'
+
+[[tracks]]
+name = '[n0stalg1a]'
+artist = 'Starset'
+album = 'R E V E L A T 1 0 N S'
+listened_at = '2026-12-29T19:51:12Z'
+
+[[tracks]]
+name = 'y 0 u s t 1 l l f e e l l 1 k e h 0 m e'
+artist = 'Starset'
+album = 'R E V E L A T 1 0 N S'
+listened_at = '2026-12-29T19:46:49Z'
+
+[[tracks]]
+name = '[aether]'
+artist = 'Starset'
+album = 'R E V E L A T 1 0 N S'
+listened_at = '2026-12-29T19:44:33Z'
+
+[[tracks]]
+name = 'f u l l c 1 r c l e'
+artist = 'Starset'
+album = 'R E V E L A T 1 0 N S'
+listened_at = '2026-12-29T19:40:17Z'
+
+[[tracks]]
+name = '[l0st]'
+artist = 'Starset'
+album = 'R E V E L A T 1 0 N S'
+listened_at = '2026-12-29T19:37:57Z'
+
+[[tracks]]
+name = 'r e d s 1 g n s'
+artist = 'Starset'
+album = 'R E V E L A T 1 0 N S'
+listened_at = '2026-12-29T19:34:20Z'
+
+[[tracks]]
+name = '[regress]'
+artist = 'Starset'
+album = 'R E V E L A T 1 0 N S'
+listened_at = '2026-12-29T19:31:30Z'
+
+[[tracks]]
+name = 't r a n s f u s 1 0 n'
+artist = 'Starset'
+album = 'R E V E L A T 1 0 N S'
+listened_at = '2026-12-29T19:26:42Z'
+
+[[tracks]]
+name = '[bl00d]'
+artist = 'Starset'
+album = 'R E V E L A T 1 0 N S'
+listened_at = '2026-12-29T19:25:31Z'
+
+[[tracks]]
+name = 'a l w a y s y 0 u'
+artist = 'Starset'
+album = 'R E V E L A T 1 0 N S'
+listened_at = '2026-12-29T19:20:36Z'
+
+[[tracks]]
+name = '[tunnel]'
+artist = 'Starset'
+album = 'R E V E L A T 1 0 N S'
+listened_at = '2026-12-29T19:18:50Z'
+
+[[tracks]]
+name = 'b l u e s k 1 e s'
+artist = 'Starset'
+album = 'R E V E L A T 1 0 N S'
+listened_at = '2026-12-29T19:13:57Z'
+
+[[tracks]]
+name = '[dearth]'
+artist = 'Starset'
+album = 'R E V E L A T 1 0 N S'
+listened_at = '2026-12-29T19:12:33Z'
+
+[[tracks]]
+name = 'a n 0 m a l y'
+artist = 'Starset'
+album = 'R E V E L A T 1 0 N S'
+listened_at = '2026-12-29T19:08:08Z'
+
+[[tracks]]
+name = 'a r c h e t y p e'
+artist = 'Starset'
+album = 'R E V E L A T 1 0 N S'
+listened_at = '2026-12-29T19:04:08Z'
+
+[[tracks]]
+name = '[purge]'
+artist = 'Starset'
+album = 'R E V E L A T 1 0 N S'
+listened_at = '2026-12-29T19:03:28Z'
+
+[[tracks]]
+name = 'p e r 1 s c 0 p e'
+artist = 'Starset'
+album = 'R E V E L A T 1 0 N S'
+listened_at = '2026-12-29T18:58:31Z'
+
+[[tracks]]
+name = '[m00n]'
+artist = 'Starset'
+album = 'R E V E L A T 1 0 N S'
+listened_at = '2026-12-29T18:56:25Z'
+
+[[tracks]]
+name = 'v 0 y a g e r'
+artist = 'Starset'
+album = 'R E V E L A T 1 0 N S'
+listened_at = '2026-12-29T18:51:39Z'
+
+[[tracks]]
+name = '[p10neer]'
+artist = 'Starset'
+album = 'R E V E L A T 1 0 N S'
+listened_at = '2026-12-29T18:48:47Z'
+
+[[tracks]]
+name = 'a n n 1 h 1 l a t 1 0 n - Extended Version'
+artist = 'Starset'
+album = 'R E V E L A T 1 0 N S'
+listened_at = '2026-12-29T18:43:32Z'
+
+[[tracks]]
+name = '[null]'
+artist = 'Starset'
+album = 'R E V E L A T 1 0 N S'
+listened_at = '2026-12-29T18:42:58Z'
+
+[[tracks]]
+name = 'p a p e r m a c h e'
+artist = 'Starset'
+album = 'R E V E L A T 1 0 N S'
+listened_at = '2026-12-29T18:38:56Z'
+
+[[tracks]]
+name = '[hex]'
+artist = 'Starset'
+album = 'R E V E L A T 1 0 N S'
+listened_at = '2026-12-29T18:38:16Z'
+
+[[tracks]]
+name = 'e n 1 g m a'
+artist = 'Starset'
+album = 'R E V E L A T 1 0 N S'
+listened_at = '2026-12-29T18:34:50Z'
+
+[[tracks]]
+name = 'p a r a d 0 x 1 c'
+artist = 'Starset'
+album = 'R E V E L A T 1 0 N S'
+listened_at = '2026-12-29T18:29:18Z'
+
+[[tracks]]
+name = '[genesys]'
+artist = 'Starset'
+album = 'R E V E L A T 1 0 N S'
+listened_at = '2026-12-29T18:28:13Z'
+
+[[tracks]]
+name = 'The Dawn Is Hollow'
+artist = 'Ulcerate'
+album = 'Cutting The Throat Of God'
+listened_at = '2026-12-29T18:18:53Z'
+
+[[tracks]]
+name = 'To Flow Through Ashen Hearts'
+artist = 'Ulcerate'
+album = 'Cutting The Throat Of God'
+listened_at = '2026-12-29T18:11:46Z'
+
+[[tracks]]
+name = 'Cutting the Throat of God'
+artist = 'Ulcerate'
+album = 'Cutting The Throat Of God'
+listened_at = '2026-12-29T17:58:04Z'
+
+[[tracks]]
+name = 'Undying as an Apparition'
+artist = 'Ulcerate'
+album = 'Cutting The Throat Of God'
+listened_at = '2026-12-29T17:48:30Z'
+
+[[tracks]]
+name = 'To See Death Just Once'
+artist = 'Ulcerate'
+album = 'Cutting The Throat Of God'
+listened_at = '2026-12-29T17:40:07Z'
+
+[[tracks]]
+name = 'Transfiguration In and Out of Worlds'
+artist = 'Ulcerate'
+album = 'Cutting The Throat Of God'
+listened_at = '2026-12-29T17:31:34Z'
+
+[[tracks]]
+name = 'Further Opening the Wounds'
+artist = 'Ulcerate'
+album = 'Cutting The Throat Of God'
+listened_at = '2026-12-29T17:23:36Z'
+
+[[tracks]]
+name = 'The Dawn Is Hollow'
+artist = 'Ulcerate'
+album = 'Cutting The Throat Of God'
+listened_at = '2026-12-29T17:16:03Z'
+
+[[tracks]]
+name = 'To Flow Through Ashen Hearts'
+artist = 'Ulcerate'
+album = 'Cutting The Throat Of God'
+listened_at = '2026-12-29T17:08:56Z'
+
+[[tracks]]
+name = '''Witch's Spell'''
+artist = 'AC/DC'
+album = 'Power Up'
+listened_at = '2026-12-29T17:05:58Z'
+
+[[tracks]]
+name = '''Kick You When You're Down'''
+artist = 'AC/DC'
+album = 'Power Up'
+listened_at = '2026-12-29T17:02:47Z'
+
+[[tracks]]
+name = 'Through The Mists Of Time'
+artist = 'AC/DC'
+album = 'Power Up'
+listened_at = '2026-12-29T16:59:15Z'
+
+[[tracks]]
 name = 'Shot in the Dark'
 artist = 'AC/DC'
 album = 'Power Up'
