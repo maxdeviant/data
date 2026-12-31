@@ -1,4 +1,22 @@
 [[tracks]]
+name = 'Echo Sonata'
+artist = 'ERRA'
+album = 'Silence Outlives the Earth'
+listened_at = '2026-12-31T01:47:09Z'
+
+[[tracks]]
+name = 'cicada siren'
+artist = 'ERRA'
+album = 'Silence Outlives the Earth'
+listened_at = '2026-12-31T01:43:11Z'
+
+[[tracks]]
+name = 'black cloud'
+artist = 'ERRA'
+album = 'Silence Outlives the Earth'
+listened_at = '2026-12-31T01:39:33Z'
+
+[[tracks]]
 name = 'Luminary'
 artist = 'Gaerea'
 album = 'Loss'
